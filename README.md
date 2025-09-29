@@ -107,7 +107,6 @@ The allocator supports the following operations (through commands):
 
 ## Reflections
 
-From the original notes:
 - Sorting with selection sort is not optimal; a more efficient insertion strategy could be used.  
 - Working with doubly-linked lists and void pointers improved familiarity with pointer manipulation in C.  
 - The project emphasizes the importance of consistent memory allocation and deallocation.
